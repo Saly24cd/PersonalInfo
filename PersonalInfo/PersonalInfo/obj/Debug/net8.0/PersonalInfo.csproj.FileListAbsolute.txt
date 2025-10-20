@@ -1,0 +1,14 @@
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\PersonalInfo\PersonalInfo\bin\Debug\net8.0\PersonalInfo.exe
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\PersonalInfo\PersonalInfo\bin\Debug\net8.0\PersonalInfo.deps.json
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\PersonalInfo\PersonalInfo\bin\Debug\net8.0\PersonalInfo.runtimeconfig.json
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\PersonalInfo\PersonalInfo\bin\Debug\net8.0\PersonalInfo.dll
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\PersonalInfo\PersonalInfo\bin\Debug\net8.0\PersonalInfo.pdb
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\PersonalInfo\PersonalInfo\obj\Debug\net8.0\PersonalInfo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\PersonalInfo\PersonalInfo\obj\Debug\net8.0\PersonalInfo.AssemblyInfoInputs.cache
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\PersonalInfo\PersonalInfo\obj\Debug\net8.0\PersonalInfo.AssemblyInfo.cs
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\PersonalInfo\PersonalInfo\obj\Debug\net8.0\PersonalInfo.csproj.CoreCompileInputs.cache
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\PersonalInfo\PersonalInfo\obj\Debug\net8.0\PersonalInfo.dll
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\PersonalInfo\PersonalInfo\obj\Debug\net8.0\refint\PersonalInfo.dll
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\PersonalInfo\PersonalInfo\obj\Debug\net8.0\PersonalInfo.pdb
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\PersonalInfo\PersonalInfo\obj\Debug\net8.0\PersonalInfo.genruntimeconfig.cache
+C:\Users\2QL5CB4 User\OneDrive - Texas A&M University - Central Texas\C# Web and Windows 2025\Programs\PersonalInfo\PersonalInfo\obj\Debug\net8.0\ref\PersonalInfo.dll
